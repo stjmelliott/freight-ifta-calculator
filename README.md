@@ -1,3 +1,5 @@
+![EXSPEEDITE Freight IFTA Calculator](https://exspeedite.com/assets/brand-blast/github-banner-ifta-calculator-1280x640.png)
+
 # `@exspeedite/freight-ifta-calculator`
 
 [![Built by EXSPEEDITE](https://img.shields.io/badge/Built%20by-EXSPEEDITE%20(Since%202008)-0f172a.svg)](https://exspeedite.com)
