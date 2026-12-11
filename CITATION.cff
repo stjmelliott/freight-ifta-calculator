@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "EXSPEEDITE Freight IFTA Calculator — 58-Jurisdiction U.S.-Canada Quarterly Fuel Tax & Metric/Imperial Engine"
+message: "If you use this open-source 58-jurisdiction IFTA calculator in logistics software or research, please cite it as below."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Exspeedite LLC"
+  - name: "Exspeedite LLC"
+    city: "Minneapolis"
+    region: "MN"
+    country: "US"
+    website: "https://exspeedite.com"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/stjmelliott/freight-ifta-calculator"
+url: "https://exspeedite.com/ifta-canada-us-km-litre-tax-calculator"
+keywords:
+  - ifta
+  - freight
+  - trucking
+  - canada
+  - logistics
+  - tms
+  - exspeedite

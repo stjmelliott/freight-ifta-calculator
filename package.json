@@ -1,0 +1,58 @@
+{
+  "name": "@exspeedite/freight-ifta-calculator",
+  "version": "1.0.0",
+  "description": "Zero-dependency, browser- and Node 18+-compatible IFTA quarterly fuel tax and U.S.–Canada metric/imperial (km/L & mi/gal, CAD/USD) reconciliation calculator across all 58 IFTA member jurisdictions.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ifta",
+    "ifta-calculator",
+    "fuel-tax",
+    "diesel-tax",
+    "trucking",
+    "freight",
+    "logistics",
+    "tms",
+    "motor-carrier",
+    "canada",
+    "us-canada",
+    "cross-border",
+    "metric-conversion",
+    "km-to-miles",
+    "litres-to-gallons",
+    "fleet-mpg",
+    "compliance",
+    "zero-dependency",
+    "exspeedite"
+  ],
+  "author": "Exspeedite LLC <support@exspeedite.com> (https://exspeedite.com/)",
+  "license": "MIT",
+  "homepage": "https://exspeedite.com/ifta-canada-us-km-litre-tax-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stjmelliott/freight-ifta-calculator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stjmelliott/freight-ifta-calculator/issues",
+    "email": "support@exspeedite.com"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
